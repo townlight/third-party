@@ -51,4 +51,8 @@ connections for hours, and Windows contract runs failed before any test ran.
 
 The files in each release keep their upstream licenses. The PostGIS bundle includes GPL-2.0
 and LGPL components; see [SOURCE-OFFER.md](SOURCE-OFFER.md) for the source code and the
-written offer. This repository's own text is AGPL-3.0, the same as other Townlight repositories.
+written offer.
+
+This repository's own code is licensed under the Apache License, Version 2.0
+(see [LICENSE](LICENSE)). This repository's own documents are licensed under
+CC BY 4.0.

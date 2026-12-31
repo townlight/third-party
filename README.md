@@ -56,3 +56,12 @@ written offer.
 This repository's own code is licensed under the Apache License, Version 2.0
 (see [LICENSE](LICENSE)). This repository's own documents are licensed under
 CC BY 4.0.
+
+## Agent-Ready Standard
+
+This repository is a fixture supply repository: it has no runtime service, API,
+or `install-manifest.json`. The [ForkCommons Agent-Ready Standard v1.0](https://github.com/forkcommons/.github/blob/main/docs/AGENT-READY-STANDARD.md)
+applies to the Townlight products that consume these copies; each product publishes
+its own `install-manifest.json` and Agent-Ready documentation. Files and release
+assets here remain byte-for-byte upstream copies and are never modified for
+Agent-Ready work.
